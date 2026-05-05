@@ -1,0 +1,8 @@
+[project]
+name = "xiaomi-heic"
+version = "0.1.0"
+description = "Convert iPhone Live Photo to Xiaomi motion photo."
+requires-python = ">=3.12"
+
+[project.scripts]
+xiaomi-heic = "convert_livephoto_to_xiaomi:main"
